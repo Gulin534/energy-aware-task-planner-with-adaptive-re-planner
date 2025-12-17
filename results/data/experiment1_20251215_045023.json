@@ -1,0 +1,288 @@
+{
+  "adaptive": [
+    {
+      "mission_number": 1,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 149.1043181984534,
+      "replans": 2
+    },
+    {
+      "mission_number": 2,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 144.4228341293543,
+      "replans": 3
+    },
+    {
+      "mission_number": 3,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 152.48199638822845,
+      "replans": 2
+    },
+    {
+      "mission_number": 4,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 144.82309473686655,
+      "replans": 3
+    },
+    {
+      "mission_number": 5,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 168.11082945063615,
+      "replans": 3
+    },
+    {
+      "mission_number": 6,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 149.7055330793447,
+      "replans": 2
+    },
+    {
+      "mission_number": 7,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 153.66558726339463,
+      "replans": 2
+    },
+    {
+      "mission_number": 8,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 148.09356819687036,
+      "replans": 3
+    },
+    {
+      "mission_number": 9,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 151.66231259412388,
+      "replans": 2
+    },
+    {
+      "mission_number": 10,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 152.99262908276432,
+      "replans": 2
+    },
+    {
+      "mission_number": 11,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 163.5240002726798,
+      "replans": 3
+    },
+    {
+      "mission_number": 12,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 161.88382918633187,
+      "replans": 2
+    },
+    {
+      "mission_number": 13,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 161.07862677111063,
+      "replans": 3
+    },
+    {
+      "mission_number": 14,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 150.81936627747956,
+      "replans": 3
+    },
+    {
+      "mission_number": 15,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 163.45545734847641,
+      "replans": 3
+    },
+    {
+      "mission_number": 16,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 143.64863885194546,
+      "replans": 3
+    },
+    {
+      "mission_number": 17,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 164.19132726440762,
+      "replans": 2
+    },
+    {
+      "mission_number": 18,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 149.35820628793846,
+      "replans": 2
+    },
+    {
+      "mission_number": 19,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 155.17831381201287,
+      "replans": 2
+    },
+    {
+      "mission_number": 20,
+      "tasks_completed": 4,
+      "mission_value": 270.0,
+      "energy_used": 155.75732989328947,
+      "replans": 2
+    }
+  ],
+  "non_adaptive": [
+    {
+      "mission_number": 1,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 99.81754504580361,
+      "replans": 0
+    },
+    {
+      "mission_number": 2,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 91.27700152023526,
+      "replans": 0
+    },
+    {
+      "mission_number": 3,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 103.94576287557692,
+      "replans": 0
+    },
+    {
+      "mission_number": 4,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 93.67351725911945,
+      "replans": 0
+    },
+    {
+      "mission_number": 5,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 108.55926933975908,
+      "replans": 0
+    },
+    {
+      "mission_number": 6,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 98.47958350768286,
+      "replans": 0
+    },
+    {
+      "mission_number": 7,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 103.10430511171985,
+      "replans": 0
+    },
+    {
+      "mission_number": 8,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 90.2782708814965,
+      "replans": 0
+    },
+    {
+      "mission_number": 9,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 102.06482655791066,
+      "replans": 0
+    },
+    {
+      "mission_number": 10,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 94.06292085229143,
+      "replans": 0
+    },
+    {
+      "mission_number": 11,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 110.03422966157319,
+      "replans": 0
+    },
+    {
+      "mission_number": 12,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 104.72492744249168,
+      "replans": 0
+    },
+    {
+      "mission_number": 13,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 107.60238915480542,
+      "replans": 0
+    },
+    {
+      "mission_number": 14,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 93.20951905032456,
+      "replans": 0
+    },
+    {
+      "mission_number": 15,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 109.3300758071803,
+      "replans": 0
+    },
+    {
+      "mission_number": 16,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 89.67085485585767,
+      "replans": 0
+    },
+    {
+      "mission_number": 17,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 103.24174956131262,
+      "replans": 0
+    },
+    {
+      "mission_number": 18,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 103.30372427721824,
+      "replans": 0
+    },
+    {
+      "mission_number": 19,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 96.4634899826559,
+      "replans": 0
+    },
+    {
+      "mission_number": 20,
+      "tasks_completed": 3,
+      "mission_value": 260.0,
+      "energy_used": 104.8999038358697,
+      "replans": 0
+    }
+  ],
+  "num_missions": 20,
+  "timestamp": "20251215_045023"
+}

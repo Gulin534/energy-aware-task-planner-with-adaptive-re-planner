@@ -1,0 +1,11 @@
+task_name,energy_drop,duration,modules_used,depth_change,distance
+scan_with_sonar,8,10,sonar,0,50
+take_photo,6,5,camera,0,20
+return_to_base,12,15,thrusters,5,100
+idle,3,10,none,0,0
+inspect_pipeline,18,30,camera+sonar+lights,2,150
+collect_sample,15,20,manipulator+camera,3,80
+measure_water_quality,7,8,sensors,0,30
+navigate_to_waypoint,10,12,thrusters+navigation,0,200
+perform_survey,20,25,sonar+camera+navigation,1,300
+emergency_surface,8,5,thrusters,10,0

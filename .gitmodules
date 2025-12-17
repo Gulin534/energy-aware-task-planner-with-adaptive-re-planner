@@ -1,0 +1,3 @@
+[submodule "holoocean"]
+	path = holoocean
+	url = https://github.com/triton-holoocean/HoloOcean.git

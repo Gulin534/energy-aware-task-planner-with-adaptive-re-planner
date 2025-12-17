@@ -1,0 +1,12 @@
+Tasks: 6
+Energy used: 72.2%
+Replans: 1
+Value: 380.0
+
+Tasks:
+1. inspect_pipeline
+2. scan_with_sonar
+3. collect_sample
+4. perform_survey
+5. take_photo
+6. return_to_base
