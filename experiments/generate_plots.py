@@ -1,6 +1,3 @@
-"""
-Generate pretty graphs from experimental results
-"""
 
 import json
 import matplotlib.pyplot as plt
@@ -29,9 +26,9 @@ print(f"\nLoaded results from: {files[-1].name}")
 adaptive = data["adaptive"]
 non_adaptive = data["non_adaptive"]
 
-# ============================================================================
+
 # PLOT 1: BAR CHART COMPARISON
-# ============================================================================
+
 
 print("\nCreating Plot 1: Comparison bar chart...")
 
@@ -79,9 +76,9 @@ plt.savefig(output_file, dpi=300, bbox_inches='tight')
 print(f"  ✓ Saved: {output_file}")
 plt.close()
 
-# ============================================================================
+
 # PLOT 2: SUCCESS RATE
-# ============================================================================
+
 
 print("\nCreating Plot 2: Success rate chart...")
 
@@ -117,9 +114,9 @@ plt.savefig(output_file, dpi=300, bbox_inches='tight')
 print(f"  ✓ Saved: {output_file}")
 plt.close()
 
-# ============================================================================
+
 # PLOT 3: BOX PLOT
-# ============================================================================
+
 
 print("\nCreating Plot 3: Distribution box plot...")
 

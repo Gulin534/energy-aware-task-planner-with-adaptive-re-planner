@@ -1,6 +1,4 @@
-"""
-Mission executor with PROPERLY fixed replan counter and return-to-base logic.
-"""
+
 
 from simulation.lookup_loader import load_lookup_table
 from simulation.rov_simulator import BlueROV2Simulator, EnergyPredictor
@@ -144,9 +142,8 @@ class MissionExecutor:
             if not need_replan:
                 break
         
-        # ========================================================================
+      
         # CRITICAL: Ensure return_to_base happens
-        # ========================================================================
         if "return_to_base" not in completed_tasks:
             if verbose:
                 print(f"\n{'='*80}")

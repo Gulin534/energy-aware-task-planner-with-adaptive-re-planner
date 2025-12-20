@@ -1,6 +1,6 @@
 """
 Experiment 2: Compare different planning strategies
-Tests: Greedy Value vs Greedy Efficiency (2 distinct strategies)
+Tests: Greedy Value vs Greedy Efficiency 
 """
 
 import sys

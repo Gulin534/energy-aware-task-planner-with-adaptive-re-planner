@@ -1,7 +1,6 @@
 """
 Generate scatter plot for Experiment 2
-IMPROVED: Always shows all three colors in legend
-Purple = identical points, Blue/Red = unique points (if any)
+
 """
 
 import sys
@@ -35,9 +34,9 @@ strategies_data = data["strategies"]
 greedy_value = strategies_data["greedy_value"]
 greedy_efficiency = strategies_data["greedy_efficiency"]
 
-# ============================================================================
+
 # CATEGORIZE POINTS: OVERLAP vs UNIQUE
-# ============================================================================
+
 
 print("\nAnalyzing points...")
 
@@ -70,9 +69,9 @@ print(f"  Overlapping points (purple): {len(overlap_points)}")
 print(f"  Unique Greedy Value (blue): {len(unique_gv)}")
 print(f"  Unique Greedy Efficiency (red): {len(unique_ge)}")
 
-# ============================================================================
+
 # CREATE SCATTER PLOT
-# ============================================================================
+
 
 print("\nCreating scatter plot...")
 

@@ -1,6 +1,3 @@
-"""
-Improved tree builder with multiple search strategies.
-"""
 
 from typing import List, Dict, Tuple, Optional
 from dataclasses import dataclass, field

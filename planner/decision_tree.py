@@ -1,8 +1,3 @@
-"""
-Energy-aware decision tree - FINAL VERSION
-emergency_surface excluded from normal planning
-"""
-
 from typing import List, Dict, Tuple, Optional
 from dataclasses import dataclass
 from enum import Enum

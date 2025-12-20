@@ -1,6 +1,4 @@
-"""
-Lookup table loader
-"""
+
 import csv
 
 def load_lookup_table(path):
